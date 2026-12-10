@@ -1,0 +1,6 @@
+/build*/
+/install*/
+/dist/
+__pycache__/
+*.pyc
+*.swp

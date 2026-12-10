@@ -1,0 +1,3 @@
+# Preserve upstream sources and historical records byte for byte.
+third_party/** -whitespace
+docs/history/** -whitespace

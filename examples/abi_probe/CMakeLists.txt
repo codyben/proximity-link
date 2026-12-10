@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.24)
+project(ProximityLinkABIProbe LANGUAGES C CXX)
+find_package(ProximityLink 0.2 REQUIRED CONFIG)
+add_executable(abi_probe main.c)
+target_link_libraries(abi_probe PRIVATE ProximityLink::core)
+enable_testing()
+add_test(NAME installed_abi_probe COMMAND abi_probe)

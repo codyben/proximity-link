@@ -1,0 +1,330 @@
+{
+  "files": {
+    ".github/workflows/sdk.yml": {
+      "sha256": "c5450ba0514f48d3d3764cbe59e5dcbdc3b1816fb1d8438c395704ea1eb17a22",
+      "source": ".github/workflows/sdk.yml"
+    },
+    "CMakeLists.txt": {
+      "sha256": "5bfeed77cfccb8c45a18930a9ef2eae932f2f72e9f990380db9012f6740e6e57",
+      "source": "CMakeLists.txt"
+    },
+    "benchmarks/allocations.cpp": {
+      "sha256": "446ea3fc947c3d23a2fe99a6f2351c6dfa31f548667304722690ba53bb43a953",
+      "source": "benchmarks/allocations.cpp"
+    },
+    "benchmarks/allocations.hpp": {
+      "sha256": "c941e439677c2300039cfe5eb783de19f20afb47d30f9e54a402c86f370c8900",
+      "source": "benchmarks/allocations.hpp"
+    },
+    "benchmarks/transfer.cpp": {
+      "sha256": "b7e3c3154c1153769aad23dd8a713d45ca9fd600cc4cc72bd94dd389d6f2948d",
+      "source": "benchmarks/transfer.cpp"
+    },
+    "bindings/python/proximitylink.py": {
+      "sha256": "6e4be992adf23f27ca66da39945b3c03bce0a333d39b01fa0d09febac2cb6717",
+      "source": "bindings/python/proximitylink.py"
+    },
+    "bindings/python/smoke.py": {
+      "sha256": "3cc90e52a195c4724134280a3ca92a8b64cf0442bb84dc3c87380fa70f7f20ba",
+      "source": "bindings/python/smoke.py"
+    },
+    "cmake/FindProximityLinkOpus.cmake": {
+      "sha256": "9c86067e7d2d52604f92d6ea014197a2960da9db1973ba3964706baedea2e516",
+      "source": "cmake/FindProximityLinkOpus.cmake"
+    },
+    "cmake/ProximityLinkConfig.cmake.in": {
+      "sha256": "d3f717d2f27a43f919767182f7d3f20a2f1cdb3b4c9fe0a2d056e2402aed764a",
+      "source": "cmake/ProximityLinkConfig.cmake.in"
+    },
+    "core/cbor.hpp": {
+      "sha256": "f8bbe0adbfe68e36a952d60afea95c1b59b2b90e84d7934bd73e1fc965875250",
+      "source": "core/cbor.hpp"
+    },
+    "core/fixed_queue.hpp": {
+      "sha256": "1877af850e7a4ca4e3e3db0491bfd6d6747d6af77f0f6ce616afcf33c638aeef",
+      "source": "core/fixed_queue.hpp"
+    },
+    "core/manifest.cpp": {
+      "sha256": "0116a16134e18e04b887afb9a01a97e932fbbe8df89229e2ac7bc5285c8e7657",
+      "source": "core/manifest.cpp"
+    },
+    "core/manifest.hpp": {
+      "sha256": "b53cb87643447f8cd0e50d512af8d72e7ffc66828948216c815bf0f52cf6cc68",
+      "source": "core/manifest.hpp"
+    },
+    "core/media.cpp": {
+      "sha256": "cd77915f550b162e99a4d97dcacf5467a4120a5679672b019e24b65ad3b3b1ef",
+      "source": "core/media.cpp"
+    },
+    "core/media_state.hpp": {
+      "sha256": "62b900c5c1a3dfc32e267ee1d181dd08d914b50d39a20055cf5a15e02d825070",
+      "source": "core/media_state.hpp"
+    },
+    "core/protocol.cpp": {
+      "sha256": "eefce56c4e53b7e775a5ffaad551b37566fc94a4eb1fc8c351b27cdcca1accc7",
+      "source": "core/protocol.cpp"
+    },
+    "core/protocol.hpp": {
+      "sha256": "39b48e41d061b3071c4a077f5628fcb11e069c2da43738952a22cdd9fb8d3dd1",
+      "source": "core/protocol.hpp"
+    },
+    "core/room.cpp": {
+      "sha256": "8d52b4c0ff3ac4e4faf2dfbdd31b92ed1278f0d4756d07a0848f288c79910d84",
+      "source": "core/room.cpp"
+    },
+    "core/room_state.hpp": {
+      "sha256": "a9f49ec82121ef92764dc31a7fd00d531b1e97cf56446f2adb1d38c812907b35",
+      "source": "core/room_state.hpp"
+    },
+    "core/runtime.cpp": {
+      "sha256": "42476873fe302ebc64f7dc0e6de25413065c76459d3c8550dbafdd9a8a0709d6",
+      "source": "core/runtime.cpp"
+    },
+    "core/runtime.hpp": {
+      "sha256": "adb7032b075bf9acacac2d8ad02c8506e0f6a93ebaefad6fecceadbbe4db9ae6",
+      "source": "core/runtime.hpp"
+    },
+    "core/security.cpp": {
+      "sha256": "89e976f3a292c9366d966ba3f2d235094128d77553d94bacfbdb172d3f8d14b8",
+      "source": "core/security.cpp"
+    },
+    "core/security.hpp": {
+      "sha256": "1d0f004544d7b2ce94ffa0bde37fcaea3392014ece7fb0a76662d525714917c2",
+      "source": "core/security.hpp"
+    },
+    "core/simulator.cpp": {
+      "sha256": "eae5fe542a6278735e7b217ab89d434ea08752f0249f02cd8dca5f704d446b1f",
+      "source": "core/simulator.cpp"
+    },
+    "core/simulator.hpp": {
+      "sha256": "08a77dfed0e25027a9d5326bf7bd13a9151fd851b76bbdb726be80dd15972779",
+      "source": "core/simulator.hpp"
+    },
+    "core/store.cpp": {
+      "sha256": "d48ff6f59ffefb7201b6d126c00463e6dd0d8ecc8b579547a3c013787a40453a",
+      "source": "core/store.cpp"
+    },
+    "core/store.hpp": {
+      "sha256": "0db3337bb147ac5a676d80306e21a574cda0ed2e16cc420b5e4c3f9f014d3886",
+      "source": "core/store.hpp"
+    },
+    "core/transfer.cpp": {
+      "sha256": "29a01956c82b6710752d9d7540342bb2b88249c3dc92cde15f7b3bc12ae5a44f",
+      "source": "core/transfer.cpp"
+    },
+    "core/transfer.hpp": {
+      "sha256": "7789f6594fa6aa6149387dfc907bb3f063714d1baf480d5084303588c9803014",
+      "source": "core/transfer.hpp"
+    },
+    "core/transfer_ranges.hpp": {
+      "sha256": "df4b033f73951d4a97e4b646cd5d9c64a60530245a15785c21729d63056dfcdf",
+      "source": "core/transfer_ranges.hpp"
+    },
+    "core/voice.cpp": {
+      "sha256": "9724b6474ac4004053fa1376e878b8a424331ddf3154178c20a3bc15af275bc4",
+      "source": "core/voice.cpp"
+    },
+    "core/voice.hpp": {
+      "sha256": "b5b2152bfafee52409240a148668ab7b76bd1ebce444a9a370519a19f0788dde",
+      "source": "core/voice.hpp"
+    },
+    "core/voice_state.hpp": {
+      "sha256": "a49d5131c2395bc72598efdff1563411edbf5c67ebfb106f5d4b3a8c40d91190",
+      "source": "core/voice_state.hpp"
+    },
+    "core/wire_queue.hpp": {
+      "sha256": "0ec40630db794a70e40bcdc466d3f43da31033df046aa9879fcc2446ad88d775",
+      "source": "core/wire_queue.hpp"
+    },
+    "docs/history/AGENTS.md": {
+      "sha256": "159bd11c4d1068b2f9ebe89c32126aa5efdbe8d3a4436a756e724dd54ccd56dc",
+      "source": "AGENTS.md"
+    },
+    "docs/history/BUILD_LOG.md": {
+      "sha256": "00e4ebedcf3b79e83fe28acd0036dff60695e62f866e622799f11f8305694563",
+      "source": "BUILD_LOG.md"
+    },
+    "docs/history/DESIGN.md": {
+      "sha256": "4f46f30f26008f39e668c680c1acdc8f5d82ee774b6cb990b9dce3181fc8d1ce",
+      "source": "DESIGN.md"
+    },
+    "docs/history/IMPLEMENTATION_STATUS.md": {
+      "sha256": "fbc582a8693285f6a5a0fb612545dbb0e00e742339c4b1bbdaefa6b6de179e60",
+      "source": "IMPLEMENTATION_STATUS.md"
+    },
+    "docs/history/TRANSFER_PROFILING.md": {
+      "sha256": "f8f208969c15852901d55c1816bb5d9a199a315024e13ba5854c52fa2d1a06be",
+      "source": "benchmarks/README.md"
+    },
+    "docs/sdk.md": {
+      "sha256": "97aca542b4fb9bc8a905003a9af1b3e56e21cda582657403059c20760ca2b15b",
+      "source": "docs/sdk.md"
+    },
+    "docs/wire.md": {
+      "sha256": "becd58ddbf01478c71eb85bbd8e852f3b0992307c2afb97201517cfaed39305a",
+      "source": "docs/wire.md"
+    },
+    "examples/abi_probe/CMakeLists.txt": {
+      "sha256": "4f5fe43bb158b763f5abe48b22b029121c11f0419d4eee082b48884f1f129a62",
+      "source": "examples/abi_probe/CMakeLists.txt"
+    },
+    "examples/abi_probe/main.c": {
+      "sha256": "321db636feb8c17ab04f8a111a7b78f073d69762a09c4f949bc822826c5dfef7",
+      "source": "examples/abi_probe/main.c"
+    },
+    "examples/common/sim_pair.hpp": {
+      "sha256": "fd7ecc381b5d76c0aaf699bc03ff289991237a4833368a0488a7758663c0af25",
+      "source": "examples/common/sim_pair.hpp"
+    },
+    "examples/file_cli/CMakeLists.txt": {
+      "sha256": "849e4b5a6dfdb6128100fa8c25588c8708f1390d0a39e5dd51177ad96ce89a2c",
+      "source": "examples/file_cli/CMakeLists.txt"
+    },
+    "examples/file_cli/main.cpp": {
+      "sha256": "44eb849d93b29bdc0be1f621723c83432b39ef044a3af5c2196784e6c83c7744",
+      "source": "examples/file_cli/main.cpp"
+    },
+    "examples/file_cli/smoke.cmake": {
+      "sha256": "4b0602ed231caad5272b4ca4c7531193f85c7cbfc35a1ef872d24e44b680db27",
+      "source": "examples/file_cli/smoke.cmake"
+    },
+    "examples/structured_data/CMakeLists.txt": {
+      "sha256": "3ad5b665e316927e0835c519faa6a119b5f0be1933b5f754e86d983fb00321f4",
+      "source": "examples/structured_data/CMakeLists.txt"
+    },
+    "examples/structured_data/SCHEMA.md": {
+      "sha256": "585b17aa8e1a7a973fa537724a39f55aeb0e6299d58a23e7fbaa1e47a15c0723",
+      "source": "examples/structured_data/SCHEMA.md"
+    },
+    "examples/structured_data/main.cpp": {
+      "sha256": "fa435423cf1019fbbb669b2c3457be225ce170f15bbe9969f502a652f1ea64b6",
+      "source": "examples/structured_data/main.cpp"
+    },
+    "include/pl/simulator.h": {
+      "sha256": "2061fb26c4e55d0ab513df05e1a16614063c15a68695c6f3961583bb061f977e",
+      "source": "include/pl/simulator.h"
+    },
+    "include/pl/transport.h": {
+      "sha256": "61f0969d361a61b2a992c2489cfaaf4df9c59c71865c50d286796067433bbe42",
+      "source": "include/pl/transport.h"
+    },
+    "include/proximitylink.h": {
+      "sha256": "930a053b0b9c22f8a2d4776048e90737ea909d72201b277ffbe957b4ed3a9cb1",
+      "source": "include/proximitylink.h"
+    },
+    "tests/check_boundaries.py": {
+      "sha256": "65b896a5091b07748b37325d8f4c7a44ff06f39ac6d27ca8610dbd6e772cfb1c",
+      "source": "tests/check_boundaries.py"
+    },
+    "tests/contract.c": {
+      "sha256": "321db636feb8c17ab04f8a111a7b78f073d69762a09c4f949bc822826c5dfef7",
+      "source": "tests/contract.c"
+    },
+    "tests/direct.cpp": {
+      "sha256": "75dbd2c4c5d2d3a51fd96424affd92a1890026a2481d423e6ac1fda224c4c0ab",
+      "source": "tests/direct.cpp"
+    },
+    "tests/fixtures/README.md": {
+      "sha256": "bc1f7f58ac149b0a41f01396eaff032c3669a9bbab5fcf2d295bac3d31b943f4",
+      "source": "tests/fixtures/README.md"
+    },
+    "tests/fixtures/fuzz/hello": {
+      "sha256": "20d6ab5ea044bf8af5002d303217c7429c718ef9a0f2386ed49c6c06beadae92",
+      "source": "tests/fixtures/fuzz/hello"
+    },
+    "tests/fixtures/fuzz/manifest": {
+      "sha256": "26a5da7ead2e26eeebad630b7f7d7e08c266fc190faaf4d90deb5698879454f2",
+      "source": "tests/fixtures/fuzz/manifest"
+    },
+    "tests/fixtures/pq-keygen.txt": {
+      "sha256": "c48fa7ce206de9acacbfbef12a489558c5ea1550066a27e9d09d29dd370c29f9",
+      "source": "tests/fixtures/pq-keygen.txt"
+    },
+    "tests/fuzz_codec.cpp": {
+      "sha256": "663f1c1823deaa6b3661017050981bc37eb1a2552c15bb1addf573ec430cd284",
+      "source": "tests/fuzz_codec.cpp"
+    },
+    "tests/fuzz_security.cpp": {
+      "sha256": "ca1e90da3cc7e4c500d8ed42f9eb5a676f80f0b43e294d935259c9e007ceba8b",
+      "source": "tests/fuzz_security.cpp"
+    },
+    "tests/media.cpp": {
+      "sha256": "d442c9a182baf58d1c077c5b7072a5c2b2846c018365238fd714148ed15dc50e",
+      "source": "tests/media.cpp"
+    },
+    "tests/pq_vectors.cpp": {
+      "sha256": "b14af6304ca0c301e8149d16b3409863534d933788c97c47695e0c5b6db9abd3",
+      "source": "tests/pq_vectors.cpp"
+    },
+    "tests/protocol.cpp": {
+      "sha256": "d34d452dda1a4781c2958a93306cca009b8f311fa8afec924de79bda4c745ec4",
+      "source": "tests/protocol.cpp"
+    },
+    "tests/rooms.cpp": {
+      "sha256": "86d9f41653ba989f9551634154825f44ba6eb89db0ddb09eac020867ea7f721a",
+      "source": "tests/rooms.cpp"
+    },
+    "tests/simulation.cpp": {
+      "sha256": "74f1dbe991db7c7ee9f404793370ea46a546020c70e88c7bb1afdb46a0477e70",
+      "source": "tests/simulation.cpp"
+    },
+    "tests/transfers.cpp": {
+      "sha256": "c4961ce50aed1d5d4ddf63080ac7e09b83120cb63ff33abffe1641ea4beeed0a",
+      "source": "tests/transfers.cpp"
+    },
+    "tests/transport.cpp": {
+      "sha256": "f5f9a14bf80ac08c5d83dd6e29c3ba1e3283d228b9b64adb205f0d648b37927a",
+      "source": "tests/transport.cpp"
+    },
+    "tests/voice.cpp": {
+      "sha256": "e9044a7084556b6fc3a0682def737aec9d84cc03b96e954d503f50f350bcec18",
+      "source": "tests/voice.cpp"
+    },
+    "third_party/README.md": {
+      "sha256": "7623ed2daf6bc953ba28ae4268f29ec5e5bd773cd3e3d8563b8b4b8a27e64bff",
+      "source": "third_party/README.md"
+    },
+    "third_party/lz4/LICENSE": {
+      "sha256": "8b58c446121a109ccf32edc094bba3010a3d85e4ee3702950db55e4d3e87736c",
+      "source": "third_party/lz4/LICENSE"
+    },
+    "third_party/lz4/lz4.c": {
+      "sha256": "9396f7de527bc8435de9c7569fb7998e56545a84b4f3c2d808c0235c01774539",
+      "source": "third_party/lz4/lz4.c"
+    },
+    "third_party/lz4/lz4.h": {
+      "sha256": "26b82efc53d1570f3b54eef02e9c4764c1ad374ff03cac04e2ced5ea4d4c552f",
+      "source": "third_party/lz4/lz4.h"
+    },
+    "third_party/lz4/pl_lz4.c": {
+      "sha256": "adae0c62757abe8904636949ba2f698fc968dbf636796fd67aae3bcaead17f65",
+      "source": "third_party/lz4/pl_lz4.c"
+    },
+    "third_party/lz4/pl_lz4.h": {
+      "sha256": "1362674e6b41a6accf723ffdd453185efe6b5991bac7aee9deae2f36743169a4",
+      "source": "third_party/lz4/pl_lz4.h"
+    },
+    "third_party/openssl/LICENSE.txt": {
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+      "source": "third_party/openssl/LICENSE.txt"
+    },
+    "third_party/opus/LICENSE.txt": {
+      "sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551",
+      "source": "third_party/opus/LICENSE.txt"
+    },
+    "third_party/sqlite/sqlite3.c": {
+      "sha256": "e3f5d6901e7492af4a1fc8c4d745cae84c264942524c3fbfc02b82a5ca8818c8",
+      "source": "third_party/sqlite/sqlite3.c"
+    },
+    "third_party/sqlite/sqlite3.h": {
+      "sha256": "abd1514e0351f79393d1be882830afdb40a8099e8257f311f0bfdf8486f11bea",
+      "source": "third_party/sqlite/sqlite3.h"
+    },
+    "tools/build_dependencies.py": {
+      "sha256": "9aeb2eb71290651b41616197642de6d8b7d51cfb6bf4478bbaaeacf40cbf11bb",
+      "source": "tools/build_beta_dependencies.py"
+    }
+  },
+  "source_head": "2897711f29e9b238597917dbffe8f51a7748d589",
+  "source_snapshot": "working tree including uncommitted SDK changes, 2026-12-10"
+}

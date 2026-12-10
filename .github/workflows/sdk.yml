@@ -1,0 +1,47 @@
+name: SDK
+on: [push, pull_request]
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        include:
+          - cc: gcc
+            cxx: g++
+            fuzz: 'OFF'
+          - cc: clang
+            cxx: clang++
+            fuzz: 'ON'
+    env:
+      CC: ${{ matrix.cc }}
+      CXX: ${{ matrix.cxx }}
+      UBSAN_OPTIONS: halt_on_error=1
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 tools/build_dependencies.py --only openssl --jobs 2
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DPL_SANITIZERS=ON -DPL_FUZZ=${{ matrix.fuzz }} -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DOPENSSL_ROOT_DIR="$PWD/build-deps/deps-host" -DOPENSSL_USE_STATIC_LIBS=TRUE
+      - run: cmake --build build --parallel 2
+      - run: ctest --test-dir build --output-on-failure
+      - if: matrix.fuzz == 'ON'
+        run: build/fuzz_codec -runs=100000 tests/fixtures/fuzz
+      - if: matrix.fuzz == 'ON'
+        run: build/fuzz_security -runs=100000 -max_len=65536
+      - run: python tests/check_boundaries.py build/compile_commands.json
+      - run: cmake --install build --prefix "$RUNNER_TEMP/sdk"
+      - run: cp -R examples "$RUNNER_TEMP/examples"
+      - run: |
+          for example in abi_probe file_cli structured_data; do
+            cmake -S "$RUNNER_TEMP/examples/$example" -B "$RUNNER_TEMP/$example" -DCMAKE_PREFIX_PATH="$RUNNER_TEMP/sdk;$PWD/build-deps/deps-host" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=address,undefined -no-pie"
+            cmake --build "$RUNNER_TEMP/$example"
+            ctest --test-dir "$RUNNER_TEMP/$example" --output-on-failure
+          done
+  shared-voice:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 tools/build_dependencies.py --jobs 2
+      - run: cmake -S . -B build -DBUILD_SHARED_LIBS=ON -DPL_ENABLE_VOICE=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH="$PWD/build-deps/deps-host" -DOPENSSL_USE_STATIC_LIBS=TRUE
+      - run: cmake --build build --parallel 2
+      - run: ctest --test-dir build --output-on-failure
+      - run: cmake --install build --prefix "$RUNNER_TEMP/sdk"
+      - run: PYTHONPATH="$RUNNER_TEMP/sdk/share/ProximityLink/python" python -P bindings/python/smoke.py "$RUNNER_TEMP/sdk/lib/libproximitylink.so"

@@ -1,0 +1,17 @@
+find_path(ProximityLinkOpus_INCLUDE_DIR NAMES opus/opus.h)
+find_library(ProximityLinkOpus_LIBRARY NAMES opus libopus.so.0)
+if(ProximityLinkOpus_LIBRARY)
+  get_filename_component(_pl_opus_libdir "${ProximityLinkOpus_LIBRARY}" DIRECTORY)
+  if(EXISTS "${_pl_opus_libdir}/pkgconfig/opus.pc")
+    file(STRINGS "${_pl_opus_libdir}/pkgconfig/opus.pc" _pl_opus_version_line REGEX "^Version: *[0-9.]+")
+    string(REGEX REPLACE "^Version: *" "" ProximityLinkOpus_VERSION "${_pl_opus_version_line}")
+  endif()
+endif()
+include(FindPackageHandleStandardArgs)
+find_package_handle_standard_args(ProximityLinkOpus REQUIRED_VARS ProximityLinkOpus_INCLUDE_DIR ProximityLinkOpus_LIBRARY ProximityLinkOpus_VERSION VERSION_VAR ProximityLinkOpus_VERSION)
+if(ProximityLinkOpus_FOUND AND NOT TARGET ProximityLinkOpus::opus)
+  add_library(ProximityLinkOpus::opus UNKNOWN IMPORTED)
+  set_target_properties(ProximityLinkOpus::opus PROPERTIES
+    IMPORTED_LOCATION "${ProximityLinkOpus_LIBRARY}"
+    INTERFACE_INCLUDE_DIRECTORIES "${ProximityLinkOpus_INCLUDE_DIR}")
+endif()

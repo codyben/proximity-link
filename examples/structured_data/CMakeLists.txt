@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.24)
+project(ProximityLinkStructuredData LANGUAGES CXX)
+find_package(ProximityLink 0.2 REQUIRED CONFIG)
+add_executable(pl_inventory main.cpp)
+target_compile_features(pl_inventory PRIVATE cxx_std_20)
+target_link_libraries(pl_inventory PRIVATE ProximityLink::core)
+enable_testing()
+add_test(NAME installed_inventory COMMAND pl_inventory)
